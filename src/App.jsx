@@ -968,9 +968,12 @@ function Contact() {
         <p className="text-sm text-neutral-600 dark:text-neutral-400 mt-1">
           I’m open to internships, collaborations, and freelance work.
         </p>
-        <h3 className="font-semibold text-indigo-700 dark:text-indigo-300">Reach me at</h3>
-        {/* Responsive grid: 1 col on mobile, 3 cols on large */}
-        <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto">
+
+        <h3 className="mt-3 font-semibold text-indigo-700 dark:text-indigo-300">
+          Reach me at
+        </h3>
+
+        <div className="mt-4 grid grid-cols-1 md:grid-cols-2 gap-4 max-w-2xl mx-auto">
 
           {/* LinkedIn */}
           <a
@@ -991,12 +994,12 @@ function Contact() {
             <Mail className="size-4 text-pink-600 dark:text-pink-400" />
             <span className="text-sm">{DATA.email}</span>
           </a>
+
         </div>
       </div>
     </Section>
   );
 }
-
 
 
 
