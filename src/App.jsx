@@ -548,7 +548,7 @@ function About() {
     <Section id="about" title="About" kicker="Get to know me">
       <div className="max-w-6xl mx-auto text-left">
         <p className="text-[15px] leading-7 mb-4">
-          I&apos;m a 3rd-year Computer Science undergraduate at GRIET, passionate about building
+          I&apos;m a final year Computer Science  undergraduate at GRIET, passionate about building
           scalable, user-focused web applications and solving real-world problems through clean
           and efficient code.
         </p>
