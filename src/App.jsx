@@ -129,72 +129,108 @@ skills: [
     },
   ],
 
-  projects: [
-    {
-      title:"CrisisCommand",
-      desc:"An AI-powered crisis management platform that aggregates real-time data, provides predictive analytics, and facilitates coordinated response efforts during emergencies.",
-      tech: ['React', 'Node.js', 'Python', 'TensorFlow', 'Fast API','Docker','Agentic AI','LLM Applications'],
-      link: "https://github.com/pranayreddy-08/CrisisCommand",
-    },
-    {
-      title: 'CarZone',
-      desc: 'Full-stack car marketplace platform where users can list vehicles for sale, browse approved listings, search with advanced filters, and send inquiries. Includes an admin approval workflow, user dashboard, featured listings, image uploads, and authentication system.',
-      tech: [
-        'Python',
-        'Django',
-        'SQLite',
-        'PostgreSQL',
-        'HTML',
-        'CSS',
-        'Bootstrap',
-        'JavaScript',
-        'jQuery',
-        'django-ckeditor',
-        'Pillow'
-      ],
-      link: 'https://github.com/pranayreddy-08/carzone',
-    },
-    {
-      title: "Pranay's Portfolio ",
-      desc: 'Simple personal portfolio website showcasing projects and skills, built with React and Tailwind CSS.',
-      tech: ['HTML', 'CSS','JavaScript','React'],
-      link: 'https://github.com/pranayreddy-08/Pranay-s-portfolio',
-    },
-    {
-      title: 'Tic Tac Toe',
-      desc: 'Classic 2-player game with win/draw detection and reset functionality.',
-      tech: ['HTML', 'CSS', 'JavaScript'],
-      link: 'https://github.com/pranayreddy-08/tic-tac-toe',
-    },
-    {
-      title: 'Rock Paper Scissors',
-      desc: 'Simple game against computer with random choice logic and instant results.',
-      tech: ['HTML', 'CSS', 'JavaScript'],
-      link: 'https://github.com/pranayreddy-08/Rock_Paper_Scissors',
-    },
-    {
-      title: 'Quiz App',
-      desc: 'Interactive quiz fetching questions from Open Trivia DB API with timer, scoring, and high score tracking.',
-      tech: ['HTML', 'CSS', 'JavaScript', 'OpenTDB API'],
-      link: 'https://github.com/pranayreddy-08/Quiz-App',
-    },
-    {
-      title: 'Deepfake Detection ',
-      desc: 'Exploratory project on detecting AI-generated media (images/videos).',
-      tech: ['Python', 'Machine Learning', 'TensorFlow'],
-      link: 'https://github.com/pranayreddy-08/deepfake.detection',
-    },
-    {
-      title: 'ResolveAI',
-      desc: 'AI-powered incident investigation and recovery platform featuring intelligent anomaly detection, graph-based root cause analysis, agentic AI, advanced RAG, verified remediation, and an AI SRE Copilot.',
-      tech: [
-        'Python','FastAPI', 'React', 'Agentic AI','RAG',
-        'LangGraph','Machine Learning','Scikit-learn','NetworkX', 'PostgreSQL',
-        'Qdrant','Redis', 'Docker'
-      ],
-      link: 'https://github.com/pranayreddy-08/ResolveAI',
-},
-  ],
+ projects: [
+  {
+    title: 'ResolveAI',
+    desc: 'An AI-powered incident investigation and recovery platform designed for distributed systems, featuring intelligent anomaly detection, graph-based root cause analysis, agentic investigation, advanced RAG, verified remediation, and a context-aware AI SRE Copilot. Currently under development.',
+    tech: [
+      'Python',
+      'FastAPI',
+      'React',
+      'Agentic AI',
+      'RAG',
+      'LangGraph',
+      'Machine Learning',
+      'Scikit-learn',
+      'NetworkX',
+      'PostgreSQL',
+      'Qdrant',
+      'Redis',
+      'OpenTelemetry',
+      'Docker'
+    ],
+    link: 'https://github.com/pranayreddy-08/ResolveAI',
+  },
+  {
+    title: 'ECTI — Explainable Cyber Threat Intelligence',
+    desc: 'An intelligent cybersecurity platform combining graph neural networks, multi-agent AI, and explainable AI for threat detection, event correlation, risk assessment, and human-approved incident response. Includes real-time endpoint monitoring and experimental graph-based threat analysis.',
+    tech: [
+      'Python',
+      'Graph Neural Networks',
+      'GraphSAGE',
+      'Multi-Agent AI',
+      'Explainable AI',
+      'Machine Learning',
+      'SHAP',
+      'LIME',
+      'FastAPI',
+      'Cybersecurity'
+    ],
+    link: 'https://github.com/pranayreddy-08/ECTI',
+  },
+  {
+    title: 'CrisisCommand',
+    desc: 'An AI-powered crisis management platform that aggregates real-time data, delivers predictive analytics, and facilitates coordinated emergency response through intelligent decision-making and agentic AI workflows.',
+    tech: [
+      'React',
+      'Node.js',
+      'Python',
+      'TensorFlow',
+      'FastAPI',
+      'Docker',
+      'Agentic AI',
+      'LLM Applications'
+    ],
+    link: 'https://github.com/pranayreddy-08/CrisisCommand',
+  },
+  {
+    title: 'CarZone',
+    desc: 'A full-stack automotive marketplace featuring vehicle listings, advanced search and filtering, user dashboards, image uploads, customer inquiries, authentication, and an administrative listing approval workflow.',
+    tech: [
+      'Python',
+      'Django',
+      'PostgreSQL',
+      'SQLite',
+      'HTML',
+      'CSS',
+      'Bootstrap',
+      'JavaScript',
+      'jQuery'
+    ],
+    link: 'https://github.com/pranayreddy-08/carzone',
+  },
+  {
+    title: 'Deepfake Detection',
+    desc: 'A deep learning-based media authenticity detection system utilizing the Xception architecture and transfer learning to identify manipulated facial content and distinguish authentic media from AI-generated deepfakes.',
+    tech: [
+      'Python',
+      'Machine Learning',
+      'Deep Learning',
+      'Computer Vision',
+      'TensorFlow',
+      'Keras',
+      'Xception',
+      'Transfer Learning'
+    ],
+    link: 'https://github.com/pranayreddy-08/deepfake.detection',
+  },
+  {
+    title: 'Library Management API',
+    desc: 'A RESTful backend application featuring library resource management, JWT-based authentication, secure password hashing, relational database integration, request validation, database migrations, and automated API testing.',
+    tech: [
+      'Python',
+      'FastAPI',
+      'REST API',
+      'MySQL',
+      'SQLAlchemy',
+      'Pydantic',
+      'Alembic',
+      'JWT',
+      'Pytest'
+    ],
+    link: 'https://github.com/pranayreddy-08/library-management-api',
+  },
+],
 };
 // ======== END DATA ========
 
