@@ -45,14 +45,13 @@ import {
 // ======== EDIT YOUR DATA HERE ========
 const DATA = {
   name: 'Pranay Reddy Edmala',
-  headline: 'Aspiring Full-Stack Developer • DSA Enthusiast',
+  headline: 'Aspiring Software Developer • DSA Enthusiast',
   location: 'Hyderabad, India',
   about:
     "I'm a final year B.Tech (CSBS) student at GRIET with a passion for building clean, responsive web apps and sharpening problem-solving through competitive programming.",
   summary:
     "I enjoy turning ideas into working products using React and JavaScript on the front end, and I’m exploring Python/Node on the back end. I’m actively learning advanced DSA and system design.",
   email: 'pranayreddyedmala@gmail.com',
-  phone: '+91 7013890597', 
 
   links: {
     github:   'https://github.com/pranayreddy-08',
@@ -972,14 +971,6 @@ function Contact() {
         <h3 className="font-semibold text-indigo-700 dark:text-indigo-300">Reach me at</h3>
         {/* Responsive grid: 1 col on mobile, 3 cols on large */}
         <div className="mt-4 grid grid-cols-1 md:grid-cols-3 gap-4 max-w-4xl mx-auto">
-          {/* Mobile */}
-          <a
-            href={`tel:${DATA.phone}`}
-            className="flex items-center justify-center gap-3 rounded-lg border border-neutral-200 dark:border-neutral-800 px-4 py-3 hover:bg-neutral-50 dark:hover:bg-neutral-900/40 transition"
-          >
-            <Phone className="size-4 text-emerald-600 dark:text-emerald-400" />
-            <span className="text-sm">{DATA.phone}</span>
-          </a>
 
           {/* LinkedIn */}
           <a
