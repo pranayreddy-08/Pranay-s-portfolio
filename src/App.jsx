@@ -48,7 +48,7 @@ const DATA = {
   headline: 'Aspiring Full-Stack Developer • DSA Enthusiast',
   location: 'Hyderabad, India',
   about:
-    "I'm a 3rd-year B.Tech (CSBS) student at GRIET with a passion for building clean, responsive web apps and sharpening problem-solving through competitive programming.",
+    "I'm a final year B.Tech (CSBS) student at GRIET with a passion for building clean, responsive web apps and sharpening problem-solving through competitive programming.",
   summary:
     "I enjoy turning ideas into working products using React and JavaScript on the front end, and I’m exploring Python/Node on the back end. I’m actively learning advanced DSA and system design.",
   email: 'pranayreddyedmala@gmail.com',
@@ -185,11 +185,15 @@ skills: [
       link: 'https://github.com/pranayreddy-08/deepfake.detection',
     },
     {
-      title: 'StudySync',
-      desc: 'Landing page UI built while practicing modern layouts.',
-      tech: ['HTML', 'CSS'],
-      link: 'https://github.com/pranayreddy-08/StudySync',
-    },
+      title: 'ResolveAI',
+      desc: 'AI-powered incident investigation and recovery platform featuring intelligent anomaly detection, graph-based root cause analysis, agentic AI, advanced RAG, verified remediation, and an AI SRE Copilot.',
+      tech: [
+        'Python','FastAPI', 'React', 'Agentic AI','RAG',
+        'LangGraph','Machine Learning','Scikit-learn','NetworkX', 'PostgreSQL',
+        'Qdrant','Redis', 'Docker'
+      ],
+      link: 'https://github.com/pranayreddy-08/ResolveAI',
+},
   ],
 };
 // ======== END DATA ========
