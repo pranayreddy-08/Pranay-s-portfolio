@@ -126,6 +126,14 @@ skills: [
       color: 'amber',
       Icon: Code2,
     },
+    {
+      title: 'Ethical Hacker',
+      issuer: 'Credly',
+      category: 'Cybersecurity',
+      link: 'https://www.credly.com/badges/b44cd3b8-f6f8-4b79-a22e-65fb09144370/public_url',
+      color: 'green',
+      Icon: ShieldCheck,
+    },
   ],
 
  projects: [
