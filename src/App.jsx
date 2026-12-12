@@ -12,6 +12,7 @@ import {
   BrainCircuit,
   Phone,
   Shield,
+  ShieldCheck,
   Terminal,
   ChevronLeft,
   ChevronRight,
@@ -931,6 +932,12 @@ const colorMap = {
     icon: 'text-amber-700 dark:text-amber-300',
     badge: 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300',
     glow: 'hover:shadow-amber-500/20',
+  },
+  green: {
+  bg: 'bg-green-100 dark:bg-green-900/40',
+  icon: 'text-green-700 dark:text-green-300',
+  badge: 'bg-green-100 text-green-700 dark:bg-green-900/40 dark:text-green-300',
+  glow: 'hover:shadow-green-500/20',
   },
 };
 
